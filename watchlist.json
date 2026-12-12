@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "STLA",
-    "name": "Stellantis N.V.",
-    "target": 4.2,
-    "stop": 3.0
-  },
-  {
     "ticker": "GRAB",
     "name": "Grab Holdings Limited",
     "target": 3.5,
