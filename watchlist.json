@@ -75,5 +75,12 @@
     "buy": 0.3494,
     "target": 0.4451,
     "stop": 0.3075
+  },
+  {
+    "ticker": "CSIQ",
+    "name": "CSIQ",
+    "buy": 3.77,
+    "target": 4.5655,
+    "stop": 3.3176
   }
 ]
