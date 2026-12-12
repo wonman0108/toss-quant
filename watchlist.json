@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "UAA",
-    "name": "UAA",
-    "target": 5.8,
-    "stop": 4.0
-  },
-  {
     "ticker": "LOT",
     "name": "LOT",
     "buy": 0.2128,
