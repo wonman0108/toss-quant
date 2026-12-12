@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "GRAB",
-    "name": "Grab Holdings Limited",
-    "target": 3.5,
-    "stop": 2.55
-  },
-  {
     "ticker": "NIO",
     "name": "NIO Inc.",
     "target": 3.3,
