@@ -60,12 +60,6 @@
     "stop": 0.88
   },
   {
-    "ticker": "UAA",
-    "name": "UAA",
-    "target": 5.8,
-    "stop": 4.0
-  },
-  {
     "ticker": "SFIX",
     "name": "SFIX",
     "target": 4.8,
@@ -76,5 +70,11 @@
     "name": "ONDS",
     "target": 5.5,
     "stop": 3.6
+  },
+  {
+    "ticker": "UAA",
+    "name": "UAA",
+    "target": 5.8,
+    "stop": 4.0
   }
 ]
