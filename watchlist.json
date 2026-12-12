@@ -68,5 +68,12 @@
     "buy": 4.136,
     "target": 5.405,
     "stop": 3.6397
+  },
+  {
+    "ticker": "IHRT",
+    "name": "IHRT",
+    "buy": 0.3494,
+    "target": 0.4451,
+    "stop": 0.3075
   }
 ]
