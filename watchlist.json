@@ -52,5 +52,11 @@
     "name": "SABR",
     "target": 2.4,
     "stop": 1.57
+  },
+  {
+    "ticker": "HTZ",
+    "name": "HTZ",
+    "target": 1.35,
+    "stop": 0.88
   }
 ]
