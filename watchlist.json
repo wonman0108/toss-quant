@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "ticker": "NIO",
+    "name": "NIO Inc.",
+    "target": 3.15,
+    "stop": 2.4
+  }
+]
