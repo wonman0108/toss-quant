@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "OI",
-    "name": "OI",
-    "target": 5.3,
-    "stop": 3.48
-  },
-  {
     "ticker": "SABR",
     "name": "SABR",
     "target": 2.4,
