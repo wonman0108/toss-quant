@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "SFIX",
-    "name": "SFIX",
-    "target": 4.8,
-    "stop": 3.1
-  },
-  {
     "ticker": "ONDS",
     "name": "ONDS",
     "target": 5.5,
