@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "JEM",
-    "name": "제이이엠",
-    "target": 0.0,
-    "stop": 0.0
-  },
-  {
     "ticker": "ELPW",
     "name": "이엘피더블유",
     "target": 0.0,
