@@ -4,5 +4,11 @@
     "name": "NIO Inc.",
     "target": 3.15,
     "stop": 2.4
+  },
+  {
+    "ticker": "RIG",
+    "name": "Transocean Ltd (Switzerland)",
+    "target": 5.1,
+    "stop": 4.1
   }
 ]
