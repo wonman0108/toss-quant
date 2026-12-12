@@ -30,15 +30,15 @@
     "stop": 1.15
   },
   {
-    "ticker": "IQ",
-    "name": "IQ",
-    "target": 6.02,
-    "stop": 0.48
-  },
-  {
     "ticker": "JBLU",
     "name": "JBLU",
     "target": 36.7,
     "stop": 3.1
+  },
+  {
+    "ticker": "IQ",
+    "name": "IQ",
+    "target": 6.02,
+    "stop": 0.48
   }
 ]
