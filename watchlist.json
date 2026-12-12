@@ -28,5 +28,11 @@
     "name": "EXFY",
     "target": 14.0,
     "stop": 1.15
+  },
+  {
+    "ticker": "IQ",
+    "name": "IQ",
+    "target": 6.02,
+    "stop": 0.48
   }
 ]
