@@ -58,5 +58,11 @@
     "name": "HTZ",
     "target": 1.35,
     "stop": 0.88
+  },
+  {
+    "ticker": "UAA",
+    "name": "UAA",
+    "target": 5.8,
+    "stop": 4.0
   }
 ]
