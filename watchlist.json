@@ -83,5 +83,12 @@
     "buy": 0.2128,
     "target": 0.277,
     "stop": 0.1873
+  },
+  {
+    "ticker": "BGS",
+    "name": "BGS",
+    "buy": 4.065,
+    "target": 5.2508,
+    "stop": 3.5772
   }
 ]
