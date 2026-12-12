@@ -61,5 +61,12 @@
     "buy": 2.62,
     "target": 3.3,
     "stop": 2.3056
+  },
+  {
+    "ticker": "CABO",
+    "name": "CABO",
+    "buy": 4.136,
+    "target": 5.405,
+    "stop": 3.6397
   }
 ]
