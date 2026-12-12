@@ -33,5 +33,12 @@
     "buy": 0.5715,
     "target": 0.7585,
     "stop": 0.5029
+  },
+  {
+    "ticker": "SFIX",
+    "name": "SFIX",
+    "buy": 3.1064,
+    "target": 4.375,
+    "stop": 2.7336
   }
 ]
