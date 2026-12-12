@@ -54,5 +54,12 @@
     "buy": 0.9796,
     "target": 1.2754,
     "stop": 0.862
+  },
+  {
+    "ticker": "NIO",
+    "name": "NIO",
+    "buy": 2.62,
+    "target": 3.3,
+    "stop": 2.3056
   }
 ]
