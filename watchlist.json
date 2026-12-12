@@ -76,5 +76,12 @@
     "name": "UAA",
     "target": 5.8,
     "stop": 4.0
+  },
+  {
+    "ticker": "LOT",
+    "name": "LOT",
+    "buy": 0.2128,
+    "target": 0.277,
+    "stop": 0.1873
   }
 ]
