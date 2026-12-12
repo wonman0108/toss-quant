@@ -40,5 +40,11 @@
     "name": "IQ",
     "target": 6.02,
     "stop": 0.48
+  },
+  {
+    "ticker": "OI",
+    "name": "OI",
+    "target": 5.3,
+    "stop": 3.48
   }
 ]
