@@ -47,5 +47,12 @@
     "buy": 3.7979,
     "target": 5.1875,
     "stop": 3.3422
+  },
+  {
+    "ticker": "HTZ",
+    "name": "HTZ",
+    "buy": 0.9796,
+    "target": 1.2754,
+    "stop": 0.862
   }
 ]
