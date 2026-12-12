@@ -22,5 +22,11 @@
     "name": "NIO Inc.",
     "target": 3.3,
     "stop": 2.4
+  },
+  {
+    "ticker": "EXFY",
+    "name": "EXFY",
+    "target": 14.0,
+    "stop": 1.15
   }
 ]
