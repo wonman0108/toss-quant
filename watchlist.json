@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "RIG",
-    "name": "Transocean Ltd (Switzerland)",
-    "target": 5.1,
-    "stop": 4.1
-  },
-  {
     "ticker": "STLA",
     "name": "Stellantis N.V.",
     "target": 4.2,
