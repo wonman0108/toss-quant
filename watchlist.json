@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "ONDS",
-    "name": "ONDS",
-    "target": 5.5,
-    "stop": 3.6
-  },
-  {
     "ticker": "UAA",
     "name": "UAA",
     "target": 5.8,
