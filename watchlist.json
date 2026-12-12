@@ -1,11 +1,5 @@
 [
   {
-    "ticker": "HTZ",
-    "name": "HTZ",
-    "target": 1.35,
-    "stop": 0.88
-  },
-  {
     "ticker": "SFIX",
     "name": "SFIX",
     "target": 4.8,
