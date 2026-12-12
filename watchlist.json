@@ -40,5 +40,12 @@
     "buy": 3.1064,
     "target": 4.375,
     "stop": 2.7336
+  },
+  {
+    "ticker": "ALMS",
+    "name": "ALMS",
+    "buy": 3.7979,
+    "target": 5.1875,
+    "stop": 3.3422
   }
 ]
