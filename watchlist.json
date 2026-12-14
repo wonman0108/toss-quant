@@ -1,86 +1,98 @@
 [
   {
     "ticker": "LOT",
-    "name": "LOT",
+    "name": "Lotus Technology Inc.",
     "buy": 0.2128,
     "target": 0.277,
-    "stop": 0.1873
+    "stop": 0.1873,
+    "company_name": "Lotus Technology Inc."
   },
   {
     "ticker": "BGS",
-    "name": "BGS",
+    "name": "B&G Foods, Inc.",
     "buy": 4.065,
     "target": 5.2508,
-    "stop": 3.5772
+    "stop": 3.5772,
+    "company_name": "B&G Foods, Inc."
   },
   {
     "ticker": "IMSR",
-    "name": "IMSR",
+    "name": "Terrestrial Energy Inc.",
     "buy": 2.4325,
     "target": 2.9375,
-    "stop": 2.1406
+    "stop": 2.1406,
+    "company_name": "Terrestrial Energy Inc."
   },
   {
     "ticker": "LX",
-    "name": "LX",
+    "name": "LexinFintech Holdings Ltd.",
     "buy": 0.76,
     "target": 0.975,
-    "stop": 0.6688
+    "stop": 0.6688,
+    "company_name": "LexinFintech Holdings Ltd."
   },
   {
     "ticker": "IQ",
-    "name": "IQ",
+    "name": "iQIYI, Inc.",
     "buy": 0.5715,
     "target": 0.7585,
-    "stop": 0.5029
+    "stop": 0.5029,
+    "company_name": "iQIYI, Inc."
   },
   {
     "ticker": "SFIX",
-    "name": "SFIX",
+    "name": "Stitch Fix, Inc.",
     "buy": 3.1064,
     "target": 4.375,
-    "stop": 2.7336
+    "stop": 2.7336,
+    "company_name": "Stitch Fix, Inc."
   },
   {
     "ticker": "ALMS",
-    "name": "ALMS",
+    "name": "Alumis Inc.",
     "buy": 3.7979,
     "target": 5.1875,
-    "stop": 3.3422
+    "stop": 3.3422,
+    "company_name": "Alumis Inc."
   },
   {
     "ticker": "HTZ",
-    "name": "HTZ",
+    "name": "Hertz Global Holdings, Inc",
     "buy": 0.9796,
     "target": 1.2754,
-    "stop": 0.862
+    "stop": 0.862,
+    "company_name": "Hertz Global Holdings, Inc"
   },
   {
     "ticker": "NIO",
-    "name": "NIO",
+    "name": "NIO Inc.",
     "buy": 2.62,
     "target": 3.3,
-    "stop": 2.3056
+    "stop": 2.3056,
+    "company_name": "NIO Inc."
   },
   {
     "ticker": "CABO",
-    "name": "CABO",
+    "name": "Cable One, Inc.",
     "buy": 4.136,
     "target": 5.405,
-    "stop": 3.6397
+    "stop": 3.6397,
+    "company_name": "Cable One, Inc."
   },
   {
     "ticker": "IHRT",
-    "name": "IHRT",
+    "name": "iHeartMedia, Inc.",
     "buy": 0.3494,
     "target": 0.4451,
-    "stop": 0.3075
+    "stop": 0.3075,
+    "company_name": "iHeartMedia, Inc."
   },
   {
     "ticker": "CSIQ",
-    "name": "CSIQ",
+    "name": "Canadian Solar Inc.",
     "buy": 3.77,
     "target": 4.5655,
-    "stop": 3.3176
+    "stop": 3.3176,
+    "company_name": "Canadian Solar Inc."
   }
 ]

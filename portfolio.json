@@ -3,6 +3,7 @@
     "ticker": "ELPW",
     "currency": "USD ($)",
     "avg_price": 0.797,
-    "qty": 5.0
+    "qty": 5.0,
+    "company_name": "Elong Power Holding Limited"
   }
 ]
