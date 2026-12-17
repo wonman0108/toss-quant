@@ -11,7 +11,7 @@
   "rename_NIO_b2a38d": 1797212679,
   "rename_SFIX_6d0ff9": 1797212679,
   "rename_CABO_2e5126": 1797212680,
-  "w_buy_LOT": 1797506113,
+  "w_buy_LOT": 1797517811,
   "w_stop_IMSR": 1797232930,
   "news_HTZ_a6646ccbc3": 1797212682,
   "w_buy_CABO": 1797346121,
@@ -44,5 +44,8 @@
   "imm_coil_LAR": 1797451029,
   "imm_pb_SRFM": 1797485263,
   "imm_coil_KOS": 1797455363,
-  "imm_pb_SES": 1797457754
+  "imm_pb_SES": 1797457754,
+  "delist_1wk_IHRT_27": 1797517878,
+  "w_buy_IHRT": 1797517878,
+  "w_tp_CSIQ_456": 1797517911
 }
