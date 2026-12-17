@@ -33,7 +33,7 @@
   "imm_pb_SOC": 1797320875,
   "w_stop_HTZ": 1797425523,
   "w_stop_SFIX": 1797333750,
-  "w_buy_HTZ": 1797523395,
+  "w_buy_HTZ": 1797539422,
   "delist_1wk_IHRT_25": 1797471947,
   "imm_coil_XXI": 1797346155,
   "imm_coil_FEAM": 1797351995,
@@ -53,5 +53,7 @@
   "imm_coil_NKTX": 1797525593,
   "imm_coil_BW": 1797525661,
   "imm_coil_XRX": 1797530096,
-  "imm_coil_ENVX": 1797532219
+  "imm_coil_ENVX": 1797532219,
+  "overnight_ELPW_20261217": 1797539422,
+  "imm_coil_LCID": 1797539643
 }
