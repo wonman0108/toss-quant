@@ -7,7 +7,6 @@
   "pre_stop_ELPW": 1797871918,
   "w_buy_IMSR": 1797436804,
   "w_buy_IQ": 1797413336,
-  "imm_coil_ONL": 1797268338,
   "w_buy_ALMS": 1797871918,
   "imm_coil_SES": 1797523191,
   "w_buy_SFIX": 1797346121,
@@ -53,5 +52,6 @@
   "delist_1wk_IHRT_29": 1797866164,
   "imm_coil_EVTL": 1797866232,
   "imm_coil_EGHT": 1797869117,
-  "imm_coil_CHGG": 1797872059
+  "imm_coil_CHGG": 1797872059,
+  "imm_coil_ZVIA": 1797874114
 }
