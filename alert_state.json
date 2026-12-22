@@ -2,14 +2,14 @@
   "w_buy_LOT": 1797955632,
   "w_buy_CABO": 1797876624,
   "peak_ELPW": 1.69,
-  "trail_exit_ELPW": 1797967190,
-  "w_stop_CABO": 1797967190,
+  "trail_exit_ELPW": 1797972610,
+  "w_stop_CABO": 1797972610,
   "pre_stop_ELPW": 1797952604,
   "w_buy_IMSR": 1797436804,
   "w_buy_IQ": 1797413336,
-  "w_buy_ALMS": 1797967190,
+  "w_buy_ALMS": 1797972610,
   "imm_coil_SES": 1797523191,
-  "w_stop_IQ": 1797967190,
+  "w_stop_IQ": 1797972610,
   "w_stop_HTZ": 1797970001,
   "w_buy_HTZ": 1797967190,
   "delist_1wk_IHRT_25": 1797471947,
@@ -57,5 +57,6 @@
   "imm_pb_DAVA": 1797963796,
   "imm_coil_DOUG": 1797963861,
   "imm_coil_BKKT": 1797967191,
-  "w_tp_IHRT_44": 1797970001
+  "w_tp_IHRT_44": 1797970001,
+  "overnight_ELPW_20261222": 1797972575
 }
