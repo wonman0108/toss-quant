@@ -1,5 +1,5 @@
 {
-  "w_buy_LOT": 1797949584,
+  "w_buy_LOT": 1797955632,
   "w_buy_CABO": 1797876624,
   "peak_ELPW": 1.69,
   "trail_exit_ELPW": 1797952604,
@@ -53,5 +53,6 @@
   "imm_coil_XTND": 1797887074,
   "w_stop_IMSR": 1797946363,
   "delist_1wk_IHRT_30": 1797949835,
-  "imm_coil_SSTK": 1797952675
+  "imm_coil_SSTK": 1797952675,
+  "imm_coil_DDL": 1797955699
 }
