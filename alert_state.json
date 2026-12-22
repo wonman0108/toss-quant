@@ -10,7 +10,7 @@
   "w_buy_ALMS": 1797967190,
   "imm_coil_SES": 1797523191,
   "w_stop_IQ": 1797967190,
-  "w_stop_HTZ": 1797958549,
+  "w_stop_HTZ": 1797970001,
   "w_buy_HTZ": 1797967190,
   "delist_1wk_IHRT_25": 1797471947,
   "w_buy_NIO": 1797606775,
@@ -56,5 +56,6 @@
   "imm_coil_DDL": 1797955699,
   "imm_pb_DAVA": 1797963796,
   "imm_coil_DOUG": 1797963861,
-  "imm_coil_BKKT": 1797967191
+  "imm_coil_BKKT": 1797967191,
+  "w_tp_IHRT_44": 1797970001
 }
