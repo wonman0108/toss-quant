@@ -88,11 +88,12 @@
     "company_name": "iHeartMedia, Inc."
   },
   {
-    "ticker": "CSIQ",
-    "name": "Canadian Solar Inc.",
+    "ticker": "CSIQN.MX",
+    "name": "CANADIAN SOLAR INC",
     "buy": 3.77,
-    "target": 6.18,
+    "target": 121.5,
     "stop": 3.3176,
-    "company_name": "Canadian Solar Inc."
+    "company_name": "CANADIAN SOLAR INC",
+    "prev_ticker": "CSIQ"
   }
 ]
