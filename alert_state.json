@@ -10,7 +10,7 @@
   "w_stop_IQ": 1798119374,
   "w_stop_HTZ": 1798068264,
   "w_buy_HTZ": 1798119374,
-  "w_buy_NIO": 1798061162,
+  "w_buy_NIO": 1798122635,
   "delist_1wk_IHRT_26": 1797558065,
   "imm_coil_KOS": 1797967191,
   "delist_1wk_IHRT_27": 1797517878,
@@ -57,5 +57,6 @@
   "imm_coil_EVGO": 1798054144,
   "overnight_ELPW_20261223": 1798059080,
   "news_CABO_63fbe3ed39": 1798063650,
-  "imm_pb_GPRO": 1798065984
+  "imm_pb_GPRO": 1798065984,
+  "w_stop_IHRT": 1798122602
 }
