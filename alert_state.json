@@ -13,8 +13,6 @@
   "imm_coil_KOS": 1797967191,
   "w_buy_IHRT": 1797876624,
   "delist_1wk_IHRT_28": 1797905676,
-  "imm_coil_SMR": 1797625171,
-  "imm_coil_UNIT": 1797625171,
   "overnight_ELPW_20261218": 1797627242,
   "imm_coil_TMC": 1798036755,
   "w_tp_IMSR_293": 1797627312,
@@ -47,5 +45,6 @@
   "w_stop_IHRT": 1798122602,
   "imm_coil_EMPD": 1798135869,
   "news_CABO_99d9c24f04": 1798138700,
-  "imm_pb_XRX": 1798217796
+  "imm_pb_XRX": 1798232222,
+  "overnight_ELPW_20261225": 1798231953
 }
