@@ -4,12 +4,12 @@
   "peak_ELPW": 1.69,
   "trail_exit_ELPW": 1798471405,
   "w_stop_CABO": 1798471405,
-  "pre_stop_ELPW": 1798468455,
+  "pre_stop_ELPW": 1798474525,
   "w_buy_ALMS": 1798471405,
   "w_stop_IQ": 1798471405,
   "w_stop_HTZ": 1798461197,
   "w_buy_HTZ": 1798471405,
-  "w_buy_NIO": 1798468455,
+  "w_buy_NIO": 1798474524,
   "imm_coil_KOS": 1797967191,
   "w_buy_IHRT": 1797876624,
   "delist_1wk_IHRT_28": 1797905676,
@@ -45,5 +45,6 @@
   "news_HTZ_a6646ccbc3": 1798425211,
   "news_ELPW_7f28763da9": 1798425211,
   "imm_coil_CNDT": 1798468643,
-  "imm_coil_TDUP": 1798471406
+  "imm_coil_TDUP": 1798471406,
+  "w_stop_ALMS": 1798474524
 }
