@@ -6,7 +6,7 @@
   "pre_stop_ELPW": 1798638335,
   "w_buy_ALMS": 1798638335,
   "w_stop_IQ": 1798650442,
-  "w_stop_HTZ": 1798647576,
+  "w_stop_HTZ": 1798655115,
   "w_buy_HTZ": 1798650442,
   "w_buy_NIO": 1798650442,
   "imm_coil_TMC": 1798488787,
@@ -40,5 +40,6 @@
   "overnight_ELPW_20261229": 1798576213,
   "imm_coil_MITT": 1798576321,
   "imm_pb_GEMI": 1798614284,
-  "imm_pb_TEAD": 1798581744
+  "imm_pb_TEAD": 1798581744,
+  "imm_coil_MMLP": 1798655116
 }
