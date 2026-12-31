@@ -12,7 +12,6 @@
   "imm_coil_TMC": 1798488787,
   "imm_pb_GPRO": 1798495878,
   "w_stop_IHRT": 1798634940,
-  "news_CABO_99d9c24f04": 1798138700,
   "imm_pb_XRX": 1798436592,
   "overnight_ELPW_20261225": 1798231953,
   "news_HTZ_a6646ccbc3": 1798425211,
@@ -40,5 +39,7 @@
   "w_stop_SFIX": 1798724194,
   "news_CABO_63fbe3ed39": 1798668969,
   "imm_coil_GEMI": 1798730586,
-  "imm_coil_SQNS": 1798738801
+  "imm_coil_SQNS": 1798738801,
+  "news_CABO_99d9c24f04": 1798744444,
+  "imm_coil_NPWR": 1798744511
 }
